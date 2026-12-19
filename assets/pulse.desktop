@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Pulse
+Comment=System monitor
+Exec=pulse
+Icon=pulse
+Terminal=false
+Categories=System;Monitor;
+StartupWMClass=pulse

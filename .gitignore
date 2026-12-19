@@ -1,0 +1,17 @@
+# Rust / Tauri build output
+target/
+src-tauri/target/
+src-tauri/gen/
+
+# Node (harness only; the app itself has no npm dependencies)
+node_modules/
+
+# Local config & caches
+*.log
+.DS_Store
+config.json
+
+# Editor
+.vscode/
+.idea/
+*.swp
