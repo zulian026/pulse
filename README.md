@@ -98,9 +98,26 @@ Pulse sets `WEBKIT_DISABLE_DMABUF_RENDERER=1` (unless you already set it)
 and `MALLOC_ARENA_MAX=2`, which measurably reduced WebKitGTK memory use on
 the development machine.
 
+## Download
+
+Prebuilt Linux x86_64 binaries are on the
+[Releases page](https://github.com/zulian026/pulse/releases). Download
+`pulse-v1.1.0-linux-x86_64.tar.gz`, verify it with the included `.sha256`
+file, then:
+
+```sh
+tar -xzf pulse-v1.1.0-linux-x86_64.tar.gz
+cd pulse-v1.1.0-linux-x86_64
+./install.sh
+```
+
+This installs Pulse for the current user only (no sudo). The binary was
+built on CachyOS with glibc 2.44 and needs the WebKitGTK 4.1 and GTK 3
+runtime libraries; on older distributions, build from source instead.
+
 ## Installation
 
-There is no packaged release yet; build from source.
+Build from source:
 
 ### Prerequisites
 
